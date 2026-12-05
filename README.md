@@ -1,10 +1,26 @@
 # 👋 Hello, I'm Ronaldo Rozendo — Welcome!
 
-Sou graduando em **Segurança Cibernética**, adquirindo conhecimentos sólidos em proteção de dados, análise de vulnerabilidades e gestão de riscos digitais. Minha trajetória acadêmica e prática tem sido marcada por desafios técnicos e teóricos que fortalecem minhas habilidades na defesa contra ameaças cibernéticas e na implementação de soluções inovadoras.
+Graduando em **Segurança Cibernética** com formação complementar em **DevOps** e **Cloud Computing** (Google Cloud e Microsoft), atuo na interseção entre segurança ofensiva, defesa cibernética, infraestrutura e automação. Minha formação técnica oferece base sólida para atuar em diferentes frentes do ecossistema de TI  - da arquitetura de redes e administração de sistemas à engenharia de pipelines seguros -, somada à experiência prática em **projetos independentes e entregas como freelancer** em tecnologia e automação.
 
-Atuo com foco em operações ofensivas e defensivas (**Red Team & Blue Team**), hacking ético, automações com IA voltadas para ambientes SOC e desenvolvimento de agentes inteligentes com RAG. Possuo experiência prática com ferramentas como **Kali Linux, SIEM, SOAR**, além de consultoria em **Governança de TI** (família **ISO/IEC 27000**), além dos estudos em **Engenharia Reversa**, **Análises de Malwares** e **infraestrutura de redes**.
+---
 
-Também desenvolvo em **Python, C, C#, Assembly, JavaScript, HTML e CSS**, com estudos contínuos em plataformas como **Cisco Networking Academy**, **Fortinet**, **TryHackMe**, **Let's Defender** e **Hacking Club**, além de aprofundamento em **DFIR -  Digital Forense Incident And Response**.
+### Áreas de Atuação e Projetos Práticos
+
+* **Defesa Cibernética & SOC (Blue Team):** Monitoramento, SIEM/SOAR, Cyber Threat Intelligence (**CTI**), **Threat Hunting**, resposta a incidentes e perícia digital (**DFIR**).
+* **Segurança Ofensiva (Red Team):** Testes de intrusão (**Pentest**), análise de vulnerabilidades, engenharia reversa, análise de malwares e provas de conceito (PoC).
+* **Infraestrutura, Redes & Segurança de Perímetro:** Arquitetura de redes corporativas segmentadas, servidores Linux/Windows, firewalls e soluções **Fortinet** e **Cisco**.
+* **DevSecOps & Cloud Computing:** Automação de pipelines CI/CD com **SAST** e **DAST**, contêineres, ambientes em nuvem (**Google Cloud** e **Microsoft**) e Governança de TI (**ISO/IEC 27001**).
+* **Desenvolvimento & Automação:** Criação de scripts, ferramentas e agentes com **Python**, **JavaScript**, **C** e **Assembly**.
+
+---
+
+### Certificações e Formações Técnicas
+
+* **SANS Institute:** Cyber Threat Intelligence (CTI), SOC, SIEM & SOAR e DFIR.
+* **Fortinet:** NSE 1, NSE 2 e NSE 3 concluídos (NSE 4 em andamento).
+* **Cisco:** CCNA 1, CyberOps, Network Security, Segurança de Endpoint e Gerenciamento de Ameaças Cibernéticas.
+* **IBSEC:** Analista SOC.
+* **Microsoft:** Operações de Segurança Cibernética.
 
 ---
 
